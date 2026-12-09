@@ -13,5 +13,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - run: node -v
       - run: npm test
       - run: TEST_TRANSPORT=tcp npm test
