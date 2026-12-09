@@ -54,3 +54,8 @@ docs/API.md        API 契约
 - 内存 store 是刻意的；持久化、过滤、分页、CORS 等由 `keel` issue 逐步推进。
 - 所有写操作先经过纯函数式校验；HTTP 层只做解析、状态码和错误映射。
 - 不自动合并、不自动部署；Keel 的默认完成目标是 `branch_ready` / `pr_ready`。
+
+## 测试运行速查
+
+- `npm test`：运行全部测试，HTTP 集成测试使用临时 Unix socket。
+- `TEST_TRANSPORT=tcp npm test`：运行同一套测试，HTTP 集成测试使用 `127.0.0.1` 上的临时 TCP 端口。
