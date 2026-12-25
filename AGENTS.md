@@ -14,5 +14,5 @@
 ## 工作流
 
 - 带 `keel` label 的 issue 是 Keel 自动化候选；其他 issue 默认人工处理。
-- 有 jstack 插件时走 `/flow:route`；没有时按本文件与仓库文档执行。
+- 个人端已安装 JStack v6 时先读 `route` 技能（经同目录 `here.md` 加载对应 `matt` / `pstack` 方法文件）；未安装时按本文件与仓库文档执行，自动交付止步于 `PR-ready`。
 - 保持 demo 可运行、可测试、可回滚，不引入生产凭据或外部服务。
